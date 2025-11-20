@@ -1,0 +1,76 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d7d7d7;
+  padding: 2rem;
+}
+
+.demo-container {
+  width: 700px;
+  height: 700px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  gap: 1rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.controls button {
+  width: 48px;
+  height: 48px;
+  font-size: 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background: #1f6feb;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.controls button:hover {
+  background: #1a60cf;
+}
+
+.controls button:active {
+  transform: scale(0.96);
+}
+
+.zoom-indicator {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.sheet-wrapper {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1rem;
+  overflow: auto;
+  background: #fafafa;
+}
+
+.sheet-scale {
+  position: relative;
+  display: inline-block;
+}
+
+.sheet-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: top left;
+  transition: transform 0.15s ease-out;
+}
